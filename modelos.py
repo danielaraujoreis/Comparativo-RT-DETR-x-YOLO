@@ -1,6 +1,6 @@
 from ultralytics import YOLO
 
-modelo = YOLO("yolo26l.pt")
+modelo = YOLO("modelos/yolo26l.pt")
 
 def inferenciaYOLO(imagem):
     resultado = modelo(imagem)
