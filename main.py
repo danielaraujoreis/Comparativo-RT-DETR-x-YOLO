@@ -1,7 +1,9 @@
-import modelo
+import YOLO
+import RTDETR
 
 def main():
-    modelo.inferenciaYOLO("entrada/")
+    YOLO.inferencia("entrada/")
+    RTDETR.inferencia("entrada/")
 
 if (__name__ == "__main__"):
     main()
