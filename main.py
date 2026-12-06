@@ -1,7 +1,10 @@
-import modelo
+import modelos
 
 def main():
-    modelo.inferenciaYOLO("entrada/")
+    modelos.inferencia("modelos/rtdetr-l.pt","coco128/images/train2017/")
+    modelos.inferencia("modelos/yolo26l.pt","coco128/images/train2017/")
+    modelos.validacao("modelos/rtdetr-l.pt","coco128.yaml")
+    modelos.validacao("modelos/yolo26l.pt","coco128.yaml")
 
 if (__name__ == "__main__"):
     main()
