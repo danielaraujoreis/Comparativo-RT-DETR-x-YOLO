@@ -29,4 +29,4 @@ def metricasCsv(_modelo, dataset):
     val = validacao(_modelo, dataset)
     df = pd.DataFrame.from_dict(val.box.image_metrics, orient="index")
     df.index.name = "imagem"
-    df.to_csv("metricas/" + modeloNome + "/metricas.csv")
+    df.to_csv("metricas/" + modeloNome + ".csv")
