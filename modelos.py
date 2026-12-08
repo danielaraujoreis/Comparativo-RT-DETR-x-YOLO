@@ -18,6 +18,7 @@ def validacao(_modelo, dataset):
     metricas = modelo.val(
         data=dataset,
         imgsz=640,
+        batch=1,
         rect=False,
         plots=False,
         exist_ok=True,
