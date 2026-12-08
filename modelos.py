@@ -19,6 +19,7 @@ def validacao(_modelo, dataset):
         data=dataset,
         imgsz=640,
         batch=1,
+        iou=0.5,
         rect=False,
         plots=False,
         exist_ok=True,
