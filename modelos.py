@@ -1,4 +1,5 @@
 from ultralytics import YOLO
+import pandas as pd
 
 def inferencia(_modelo, imagem):
     modelo = YOLO(_modelo)
@@ -17,8 +18,20 @@ def validacao(_modelo, dataset):
     metricas = modelo.val(
         data=dataset,
         imgsz=640,
-        save_dir="metricas/" + modeloNome,
-        name="val-" + modeloNome, exist_ok=True)
-    csv = metricas.to_csv()
-    with open("metricas/" + modeloNome + "/" + modeloNome + ".csv", "w") as f:
-        f.write(csv)
+        rect=False,
+        plots=False,
+        exist_ok=True,
+        conf=0.25)
+    return metricas
+
+def metricasCsv(_modelo, dataset):
+    modeloNome = _modelo.split("/")[-1].split(".")[0]
+    val = validacao(_modelo, dataset)
+    df = pd.DataFrame.from_dict(val.box.image_metrics, orient="index")
+    df.index.name = "imagem"
+    df.to_csv("metricas/" + modeloNome + "-por-imagem.csv")
+    resumo = {}
+    resumo.update(val.results_dict)
+    resumo.update(val.speed)
+    df = pd.DataFrame.from_dict(resumo, orient="index")
+    df.to_csv("metricas/" + modeloNome + "-resumo.csv")
