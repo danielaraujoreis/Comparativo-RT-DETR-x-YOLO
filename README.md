@@ -1,6 +1,8 @@
 # Comparativo-RT-DETR-x-YOLO
 Repositório para o trabalho avaliativo do 8° período do curso de Engenharia da Computação.
+
 Autor: Daniel Araujo dos Reis Silva
+
 Instituição: Centro Universitário de Volta Redonda - UNIFOA
 
 Esse repositório tem como objetivo realizar uma comparação entre os modelos de visão computacional da família YOLO e o RT-DETR, da Baidu.
@@ -14,7 +16,7 @@ Esse repositório tem como objetivo realizar uma comparação entre os modelos d
 - Python: v3.14.10.
 - Ultralytics: v8.4.226.
 - Pandas: v3.1.2.
-- Dataset: coco128, disponível em: `https://github.com/ultralytics/assets/releases/download/v0.0.0/coco128.zip`
+- Dataset: coco128, disponível em: `https://github.com/ultralytics/assets/releases/download/v0.0.0/coco128.zip`.
 
 
 ## Parâmetros utilizados nas inferências
@@ -27,17 +29,20 @@ Esse repositório tem como objetivo realizar uma comparação entre os modelos d
 
 ## Como reproduzir o experimento:
 Clone o repositório.
+
 Linux:
 ```bash
 git clone https://github.com/danielaraujoreis/Comparativo-RT-DETR-x-YOLO.git
 cd Comparativo-RT-DETR-x-YOLO/
 ```
 Execute o setup.py, para a instalação do ambiente .venv e as bibliotecas listadas em `requirements.txt`.
+
 Linux:
 ```bash
 ./setup.sh
 ```
 Execute o programa.
+
 Linux:
 ```bash
 ./start.sh
