@@ -1,9 +1,9 @@
 # Comparativo-RT-DETR-x-YOLO
 Repositório para o trabalho avaliativo do 8° período do curso de Engenharia da Computação.
 
-Autor: Daniel Araujo dos Reis Silva
+Autor: Daniel Araujo dos Reis Silva.
 
-Instituição: Centro Universitário de Volta Redonda - UNIFOA
+Instituição: Centro Universitário de Volta Redonda - UNIFOA.
 
 Esse repositório tem como objetivo realizar uma comparação entre os modelos de visão computacional da família YOLO e o RT-DETR, da Baidu.
 
@@ -35,6 +35,8 @@ Linux:
 git clone https://github.com/danielaraujoreis/Comparativo-RT-DETR-x-YOLO.git
 cd Comparativo-RT-DETR-x-YOLO/
 ```
+Obs: Clone o repositório em um diretório interno do sistema operacional. A utilização do programa em um disco externo ou montado pode diminuir a velocidade das inferências, alterando os resultados significativamente.
+
 Execute o setup.py, para a instalação do ambiente .venv e as bibliotecas listadas em `requirements.txt`.
 
 Linux:
@@ -47,3 +49,4 @@ Linux:
 ```bash
 ./start.sh
 ```
+Os resultados das inferências serão criados nas pastas `saidaYOLO/` e `saidaRTDETR/`, e as métricas geradas serão criadas em .csv nas pastas `metricas/`.
