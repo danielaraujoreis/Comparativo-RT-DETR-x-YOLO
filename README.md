@@ -5,7 +5,7 @@ Autor: Daniel Araujo dos Reis Silva.
 
 Instituição: Centro Universitário de Volta Redonda - UNIFOA.
 
-Esse repositório tem como objetivo realizar uma comparação entre os modelos de visão computacional da família YOLO e o RT-DETR, da Baidu.
+Esse repositório tem como objetivo realizar uma comparação entre os modelos de visão computacional da família YOLO e o RT-DETR, da Baidu, expondo os resultados em um artigo científico elaborado pelo autor.
 
 ## Especificações e ambiente computacional utilizado
 - Modelo 1: YOLO26l (large).
