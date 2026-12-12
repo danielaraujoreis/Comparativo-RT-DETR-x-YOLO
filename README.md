@@ -14,7 +14,7 @@ Esse repositório tem como objetivo comparar modelos de detecção de objetos da
 - Pandas: v3.1.2.
 - Dataset: coco128, disponível em: `https://github.com/ultralytics/assets/releases/download/v0.0.0/coco128.zip`.
 
-No experimento foi utilizado a CPU para as inferências e validações dos modelos.
+No experimento foi utilizada a CPU para as inferências e validações dos modelos.
 
 ## Parâmetros utilizados nas inferências
 - imgsz=640 - Resolução utilizada nas imagens.
